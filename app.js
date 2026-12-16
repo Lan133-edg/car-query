@@ -334,7 +334,7 @@ function donutSegments(map, topN) {
   var STORAGE_KEY = 'car_query_web_data_v1'
   var RECENT_KEY = 'car_query_web_recent_v1'
   var ADMIN_KEY = 'car_query_web_admin_v1'
-  var WEB_DATA_VERSION = 13 // v13：合入 采购通知2026-K-041（17 辆，2027 年工作号）；v12 K-040
+  var WEB_DATA_VERSION = 14 // v14：修改 2026-750（车 553629）木件/卧铺/钢门分工；v13 K-041
 
   var $ = function (id) { return document.getElementById(id) }
 
